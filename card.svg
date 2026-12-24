@@ -73,8 +73,8 @@ text {font-family: 'American Typewriter','Courier New',Courier,monospace; white-
 <path d="M52 434H388" stroke="#2a251f" stroke-width="0.8"/>
 <path d="M52 460H388" stroke="#2a251f" stroke-width="0.8"/>
 <path d="M78 34V490" stroke="#3b070c"/>
-<text x="92" y="66" font-size="15.5" letter-spacing="1.5" fill="#ece6dd">WEDNESDAY, DECEMBER 23RD.</text>
-<text x="92" y="90" font-size="12" letter-spacing="1.5" fill="#948e88">DAY 289.  GIANCARLO SARTI.</text>
+<text x="92" y="66" font-size="15.5" letter-spacing="1.5" fill="#ece6dd">THURSDAY, DECEMBER 24TH.</text>
+<text x="92" y="90" font-size="12" letter-spacing="1.5" fill="#948e88">DAY 290.  GIANCARLO SARTI.</text>
 <text x="96" y="166" font-size="62" font-weight="700" letter-spacing="1" fill="#ece6dd">1282</text>
 <path class="ink draw" pathLength="1" style="animation-delay:.5s" stroke-width="2.6" filter="url(#rough)" d="M92 148c-6-34 34-52 78-52s86 14 84 46-48 46-96 44-72-18-66-46c5-24 44-40 92-38"/>
 <text x="268" y="128" class="hand" font-size="16" fill="#e5132c" transform="rotate(-6 268 128)">contributions,</text>
